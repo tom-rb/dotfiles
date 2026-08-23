@@ -4,9 +4,11 @@ A **gate** is a decision made before implementation code exists, where changing 
 
 The files beside this one are the gates. Read this file first, then the one you are running.
 
-| File      | Gate                 | Label       |
-|-----------|----------------------|-------------|
-| `spec.md` | Spec — the behaviour | `gate:spec` |
+| File             | Gate                            | Label              |
+|------------------|---------------------------------|--------------------|
+| `spec.md`        | Spec — the behaviour            | `gate:spec`        |
+| `code-design.md` | Code design — how it gets built | `gate:code-design` |
+| `slices.md`      | Slices — the build order        | `gate:slices`      |
 
 ## The tracker
 

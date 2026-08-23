@@ -1,6 +1,7 @@
 ---
 title: The main line — code design and slice plan gates
-state: todo
+state: closed
+resolution: done
 ---
 
 Completes the default path. After this slice a technical feature runs intent ▸
@@ -28,3 +29,7 @@ The UX and fix branches. The reviewers, including the `review-specs` rewire.
 Read `gates/code-design.md`, `gates/slices.md`, then the two shims. Check that
 `gates/slices.md` states the reviewable-diff rule and that no other gate doc
 repeats it.
+
+## Notes
+
+- 2026-08-23 — built. `pi/skills/setup-my-skills/gates/code-design.md` and `gates/slices.md`, plus the `design-code` and `plan-slices` shims. The gates `README.md` file table gained both rows. `gates/slices.md` owns the keep-diffs-reviewable rule; no other gate doc mentions it. `code-design.md` ends by naming `/review-code-design`, which does not exist until `i003/s004` — the same accepted dead end `s001` left on `grill-spec`.

@@ -15,3 +15,5 @@ You are acting as an orchestrator.
 6. Check the budget again. When you have enough for a next task implementation, proceed with a new fresh implementer from step 1. Keep checking the limit between every step and spawning the implementer and reviewer until all tasks are done.
 
 *Budget rule*: When the budget is tight, don't ask questions nor wait for the user's input. Just sleep per instructions and keep running the loop until completion.
+
+*Feature completion*: when implementing slices of a feature in the development workflow, after the last slice resolves, the feature is built: `add_note` what shipped and resolve the feature. Resolving every task under it does not resolve the feature.
