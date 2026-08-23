@@ -100,3 +100,9 @@ Every rule lives where it bites, once.
 ## Notes
 
 - 2026-08-23 — designed in a `/grilling` session; frontier closed. Skill prose deliberately not written.
+- 2026-08-23 — sliced in a `/grilling` session into `i003/s001`..`i003/s004`, in build order. Decisions the slicing settled, none of them in the body above:
+  - The master copy of the gate docs ships as `pi/skills/setup-my-skills/gates/`, beside `backends/` and the registry. `setup-my-skills` step 2 renders it into a project as `docs/agents/gates/`. This repo's own copy is an output of that step, never the source.
+  - `ways-of-working` gets `disable-model-invocation: true` in `s001` and is deleted in `s004`. Two live model-invoked routers is the hazard; a typed-only fallback during the gap is not.
+  - The five `gate:*` label rows all land in `s001`, in both the registry and this repo's rendered `docs/agents/work-tracker.md`.
+  - `s002` (main line) before `s003` (UX and fix branches), because both of `s003`'s branches converge into `s002`'s gates.
+  - Proof of a slice is the user's read, listed file by file at the end of each slice. Nothing here is reachable by `make lint`, which is shellcheck over `*.sh`.
