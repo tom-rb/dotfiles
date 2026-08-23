@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ways of working — flow</title>
+<style>
+  :root {
+    --ink: #f2f2f2;
+    --dim: #9aa0a6;
+    --accent: #7fd1c1;
+    --warm: #e8b96b;
+    --cool: #8fb8f0;
+    --bg: #0d0d0f;
+  }
+  html, body { background: var(--bg); color: var(--ink); margin: 0; }
+  body { font-family: "Comic Sans MS", "Segoe Print", "Bradley Hand", cursive; }
+  header { padding: 28px 40px 0; }
+  h1 { font-size: 26px; margin: 0 0 4px; font-weight: normal; }
+  header p { margin: 0; color: var(--dim); font-size: 14px; }
+  svg { display: block; width: 100%; height: auto; }
+  .box { fill: none; stroke: var(--ink); stroke-width: 2; }
+  .box.doc { stroke: var(--warm); }
+  .box.sub { stroke: var(--cool); stroke-dasharray: none; }
+  .box.ghost { stroke: var(--dim); stroke-dasharray: 6 5; }
+  .box.router { stroke: var(--accent); stroke-width: 2.5; }
+  .t { fill: var(--ink); font-size: 17px; text-anchor: middle; dominant-baseline: middle; }
+  .t.doc { fill: var(--warm); font-size: 15px; }
+  .t.sub { fill: var(--cool); }
+  .t.ghost { fill: var(--dim); }
+  .t.router { fill: var(--accent); font-size: 19px; }
+  .sm { font-size: 12.5px; fill: var(--dim); text-anchor: middle; }
+  .lbl { font-size: 14px; fill: var(--dim); text-anchor: start; }
+  .edge { stroke: var(--ink); stroke-width: 1.8; fill: none; marker-end: url(#a); }
+  .edge.soft { stroke: var(--dim); stroke-dasharray: 6 5; marker-end: url(#ad); }
+  .edge.warm { stroke: var(--warm); marker-end: url(#aw); }
+  .edge.trunk { stroke: var(--ink); stroke-width: 1.8; marker-end: none; }
+  .stop { fill: var(--warm); font-size: 12.5px; text-anchor: middle; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Ways of working — the routed flow</h1>
+  <p>One model-invoked router. Every other step is typed. Four gate docs, each stopping for approval.</p>
+</header>
+
+<svg viewBox="0 0 1400 1430" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#f2f2f2"/>
+    </marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#9aa0a6"/>
+    </marker>
+    <marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#e8b96b"/>
+    </marker>
+  </defs>
+
+  <!-- ============ intent ============ -->
+  <polygon class="box router" points="110,340 178,400 110,460 42,400"/>
+  <text class="t router" x="110" y="394">intent</text>
+  <text class="sm" x="110" y="416">/capture-intent</text>
+  <text class="sm" x="110" y="492">model-invoked</text>
+  <text class="sm" x="110" y="510">resumes or creates</text>
+  <text class="sm" x="110" y="528">the feature</text>
+
+  <path class="edge trunk" d="M178,400 H200"/>
+  <path class="edge trunk" d="M200,150 V620"/>
+
+  <!-- branch 1: trivial -->
+  <path class="edge" d="M200,150 H424"/>
+  <text class="lbl" x="212" y="140">trivial tweak</text>
+  <rect class="box ghost" x="430" y="122" width="230" height="56" rx="26"/>
+  <text class="t ghost" x="545" y="150">do it — no gates</text>
+
+  <!-- branch 2: fog -->
+  <path class="edge" d="M200,250 H424"/>
+  <text class="lbl" x="212" y="240">too big / foggy</text>
+  <rect class="box ghost" x="430" y="222" width="230" height="56" rx="26"/>
+  <text class="t ghost" x="545" y="250">/wayfinder</text>
+
+  <!-- branch 3: ux -->
+  <path class="edge" d="M200,400 H424"/>
+  <text class="lbl" x="212" y="390">new user-facing feature</text>
+  <rect class="box" x="430" y="372" width="230" height="56" rx="26"/>
+  <text class="t" x="545" y="394">/grill-ux</text>
+  <text class="sm" x="545" y="414">grilling + prototype</text>
+  <path class="edge warm" d="M660,400 H724"/>
+  <rect class="box doc" x="730" y="366" width="230" height="68"/>
+  <text class="t doc" x="845" y="388">UX gate doc</text>
+  <text class="t doc" x="845" y="408">+ mockups</text>
+  <text class="stop" x="845" y="452">⏸ approve</text>
+
+  <!-- branch 4: spec -->
+  <path class="edge" d="M200,500 H424"/>
+  <text class="lbl" x="212" y="490">new technical feature</text>
+  <rect class="box" x="430" y="472" width="230" height="56" rx="26"/>
+  <text class="t" x="545" y="494">/grill-spec</text>
+  <text class="sm" x="545" y="514">grilling + domain-modeling</text>
+  <path class="edge warm" d="M660,500 H724"/>
+  <rect class="box doc" x="730" y="466" width="230" height="68"/>
+  <text class="t doc" x="845" y="490">spec gate doc</text>
+  <text class="sm" x="845" y="512">behaviour only · operational model</text>
+  <text class="stop" x="845" y="552">⏸ approve</text>
+
+  <!-- ux doc feeds spec -->
+  <path class="edge" d="M845,434 V450 H545 V466"/>
+  <text class="sm" x="640" y="444">new behaviour</text>
+
+  <!-- branch 5: defect -->
+  <path class="edge" d="M200,620 H424"/>
+  <text class="lbl" x="212" y="610">defect</text>
+  <rect class="box" x="430" y="592" width="230" height="56" rx="26"/>
+  <text class="t" x="545" y="620">/diagnose-defect</text>
+  <path class="edge warm" d="M660,620 H724"/>
+  <rect class="box doc ghost" x="730" y="588" width="230" height="64"/>
+  <text class="t ghost" x="845" y="610">diagnosis</text>
+  <text class="sm" x="845" y="632">untracked until it escalates</text>
+
+  <!-- escalate -->
+  <path class="edge soft" d="M500,592 V534"/>
+  <text class="sm" x="452" y="566">escalates</text>
+
+  <!-- ============ spine ============ -->
+  <!-- spec doc -> review-specs -->
+  <path class="edge" d="M845,534 V726"/>
+  <rect class="box sub" x="730" y="732" width="230" height="56" rx="26"/>
+  <text class="t sub" x="845" y="754">/review-specs</text>
+  <text class="sm" x="845" y="774">fresh subagent</text>
+  <!-- findings loop back -->
+  <path class="edge soft" d="M730,760 H694 V500 H724"/>
+  <text class="sm" x="672" y="640" transform="rotate(-90 672 640)">findings → fix</text>
+
+  <!-- review -> design-code -->
+  <path class="edge" d="M845,788 V826"/>
+  <rect class="box" x="730" y="832" width="230" height="56" rx="26"/>
+  <text class="t" x="845" y="854">/design-code</text>
+  <text class="sm" x="845" y="874">codebase-design</text>
+  <path class="edge warm" d="M960,860 H1024"/>
+  <rect class="box doc" x="1030" y="826" width="240" height="68"/>
+  <text class="t doc" x="1150" y="850">code design gate doc</text>
+  <text class="sm" x="1150" y="872">files · types · call stack · tests</text>
+  <text class="stop" x="1150" y="912">⏸ approve</text>
+
+  <!-- pure UI shortcut -->
+  <path class="edge soft" d="M960,400 H1340 V812 H900 V826"/>
+  <text class="sm" x="1150" y="392" text-anchor="start">pure UI — no new behaviour</text>
+
+  <!-- code design doc -> review-code-design -->
+  <path class="edge" d="M1150,894 V940 H845 V946"/>
+  <rect class="box sub" x="730" y="952" width="230" height="56" rx="26"/>
+  <text class="t sub" x="845" y="974">/review-code-design</text>
+  <text class="sm" x="845" y="994">fresh subagent</text>
+  <path class="edge soft" d="M730,980 H694 V860 H724"/>
+
+  <!-- plan-slices -->
+  <path class="edge" d="M845,1008 V1046"/>
+  <rect class="box" x="730" y="1052" width="230" height="56" rx="26"/>
+  <text class="t" x="845" y="1080">/plan-slices</text>
+  <path class="edge warm" d="M960,1080 H1024"/>
+  <rect class="box doc" x="1030" y="1046" width="240" height="68"/>
+  <text class="t doc" x="1150" y="1070">slice plan gate doc</text>
+  <text class="sm" x="1150" y="1092">slice 1 = tracer bullet</text>
+  <text class="stop" x="1150" y="1132">⏸ approve</text>
+
+  <!-- implement loop -->
+  <path class="edge" d="M1150,1114 V1170 H845 V1186"/>
+  <rect class="box" x="700" y="1192" width="290" height="76" rx="34"/>
+  <text class="t" x="845" y="1218">/implement-loop</text>
+  <text class="sm" x="845" y="1242">write → review → fix → prove</text>
+  <path class="edge" d="M990,1230 H1046 V1300 H700 V1268"/>
+  <text class="sm" x="880" y="1292">next slice · budget-aware</text>
+
+  <!-- diagnosis straight into the loop -->
+  <path class="edge" d="M730,620 H660 V1230 H694"/>
+  <text class="sm" x="640" y="960" transform="rotate(-90 640 960)">small fix — no gates</text>
+
+  <!-- feature resolved -->
+  <path class="edge" d="M845,1268 V1330"/>
+  <text class="t" x="845" y="1352">feature resolved</text>
+
+  <!-- ============ legend ============ -->
+  <rect class="box ghost" x="60" y="700" width="470" height="230" rx="14"/>
+  <text class="lbl" x="86" y="736" style="fill:#f2f2f2">legend</text>
+  <rect class="box router" x="86" y="756" width="26" height="20" rx="10"/>
+  <text class="lbl" x="126" y="772">model-invoked — the only always-loaded description</text>
+  <rect class="box" x="86" y="796" width="26" height="20" rx="10"/>
+  <text class="lbl" x="126" y="812">user-invoked — typed, zero context load</text>
+  <rect class="box sub" x="86" y="836" width="26" height="20" rx="10"/>
+  <text class="lbl" x="126" y="852">user-invoked, runs as a fresh-context subagent</text>
+  <rect class="box doc" x="86" y="876" width="26" height="20"/>
+  <text class="lbl" x="126" y="892">gate doc — a tracker item, approval is its resolution</text>
+
+  <text class="sm" x="295" y="962">every step's text lives in docs/agents/gates/ ;</text>
+  <text class="sm" x="295" y="982">each skill is a shim pointing at its file</text>
+</svg>
+</body>
+</html>
