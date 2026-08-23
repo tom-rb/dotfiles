@@ -6,17 +6,19 @@ The files beside this one are the gates. Read this file first, then the one you 
 
 | File             | Gate                            | Label              |
 |------------------|---------------------------------|--------------------|
+| `ux.md`          | UX — the surface                | `gate:ux`          |
 | `spec.md`        | Spec — the behaviour            | `gate:spec`        |
 | `code-design.md` | Code design — how it gets built | `gate:code-design` |
 | `slices.md`      | Slices — the build order        | `gate:slices`      |
+| `fix.md`         | Diagnosis — a defect's cause    | `gate:diagnosis`   |
+
+Which of them a piece of work runs, and in what order, is decided once by `capture-intent`. Each file names its own exits at the end.
 
 ## The tracker
 
 Everything the development workflow produces is a work item. A **feature** is an effort. Each gate doc and each slice is a task under it, a gate doc carrying its gate's label. A gate is the one task nobody executes: its body *is* the deliverable, and the user's approval *is* its resolution. Mockups, diagrams, and other artifacts that cannot be a body are `attach`ed to the item they belong to.
 
 How this project's tracker names those types, what its states are, how to claim an item, and how to invoke each verb are described in `docs/agents/work-tracker.md` — read it before the first operation. If that file is missing, this project has no tracker yet: stop and ask the user to run `/setup-my-skills`.
-
-Commit right after every gate approval and every slice completion.
 
 ## The feature
 
