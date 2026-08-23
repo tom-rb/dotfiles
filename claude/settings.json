@@ -15,7 +15,6 @@
       "DesignSync",
       "EnterPlanMode",
       "ExitPlanMode",
-      "SendMessage",
       "SendUserFile",
       "PushNotification",
       "RemoteTrigger",
