@@ -1,6 +1,7 @@
 ---
 name: ways-of-working
-description: The 4-gate feature workflow — Product, Architecture, Program Design, Vertical Slices — with explicit user approval at every gate before implementation code exists. Use when starting a new feature, a new project, or any task expected to change several files or produce a large diff. Not for trivial tweaks like renames, copy changes, or one-line config edits.
+description: The superseded 4-gate feature workflow — Product, Architecture, Program Design, Vertical Slices. Kept by hand for the gates the development workflow has not migrated yet.
+disable-model-invocation: true
 metadata: thanks to Dex Horthy
 ---
 

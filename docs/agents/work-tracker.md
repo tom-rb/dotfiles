@@ -9,8 +9,8 @@ docs/work/
   i001-zsh-and-tmux.md            ← an effort with no tasks
   f003-federated-search.md        ← an effort
   f003/                           ← its tasks, created lazily
-    g001-product.md
-    g002-architecture.md
+    g001-spec.md
+    g002-code-design.md
     s003-tracer-bullet.md
     assets/
       m001-home-mockup.html       ← artifacts that cannot be a body
@@ -29,16 +29,16 @@ docs/work/
 
 ## Types
 
-| Type      | Role   | Prefix | Asked for by    |
-|-----------|--------|--------|-----------------|
-| `map`     | effort | `w`    | wayfinder       |
-| `task`    | task   | `t`    | wayfinder       |
-| `feature` | effort | `f`    | ways-of-working |
-| `gate`    | task   | `g`    | ways-of-working |
-| `slice`   | task   | `s`    | ways-of-working |
-| `idea`    | effort | `i`    | parked by hand  |
+| Type      | Role   | Prefix | Asked for by         |
+|-----------|--------|--------|----------------------|
+| `map`     | effort | `w`    | wayfinder            |
+| `task`    | task   | `t`    | wayfinder            |
+| `feature` | effort | `f`    | development workflow |
+| `gate`    | task   | `g`    | development workflow |
+| `slice`   | task   | `s`    | development workflow |
+| `idea`    | effort | `i`    | parked by hand       |
 
-List your own types only. An agent running wayfinder reads `w*` and `t*`; it never reads `f*`.
+List your own types only. An agent running wayfinder reads `w*` and `t*`; it never reads `f*`. The **development workflow** is one asker spread over several skills — `capture-intent` and the gate skills beside it — sharing three types because they are steps of one workflow.
 
 ## States
 
@@ -62,10 +62,10 @@ A claim is advisory. Two sessions that read the file at the same moment both wri
 
 ## Labels
 
-| Label                                                                               | On               | Set by          |
-|-------------------------------------------------------------------------------------|------------------|-----------------|
-| `wayfinder:research`, `wayfinder:prototype`, `wayfinder:grilling`, `wayfinder:task` | a wayfinder task | wayfinder       |
-| `gate:1` … `gate:4`                                                                 | a gate           | ways-of-working |
+| Label                                                                               | On               | Set by               |
+|-------------------------------------------------------------------------------------|------------------|----------------------|
+| `wayfinder:research`, `wayfinder:prototype`, `wayfinder:grilling`, `wayfinder:task` | a wayfinder task | wayfinder            |
+| `gate:ux`, `gate:spec`, `gate:code-design`, `gate:slices`, `gate:diagnosis`         | a gate           | development workflow |
 
 ## An item file
 
@@ -73,7 +73,7 @@ A claim is advisory. Two sessions that read the file at the same moment both wri
 ---
 title: Tracer bullet — search returns a hardcoded hit
 state: doing
-labels: [gate:3]
+labels: [gate:spec]
 blocked_by: [f003/g002]
 ---
 
@@ -103,9 +103,9 @@ State lives in the item's own frontmatter and nowhere else. Nothing caches it �
      ```
    - one type only: the same, globbed `docs/work/f003/s*.md`
    - efforts of one type: `docs/work/w*.md`
-   - by label, anywhere — anchored, so `gate:1` does not match `gate:10`:
+   - by label, anywhere — anchored, so a label never matches a longer one starting with it:
      ```sh
-     awk 'FNR==1{n=0} /^---$/{n++;next} n==1 && /^labels:/ && /(\[|[[:space:]])gate:1([],]|$)/{print FILENAME}' docs/work/*/*.md
+     awk 'FNR==1{n=0} /^---$/{n++;next} n==1 && /^labels:/ && /(\[|[[:space:]])gate:spec([],]|$)/{print FILENAME}' docs/work/*/*.md
      ```
    - `FNR==1{n=0}` is what resets the counter per file. Without it every file after the first is read as body.
    - a conjunction is one read followed by filtering on the fields it returned, not a second pass.

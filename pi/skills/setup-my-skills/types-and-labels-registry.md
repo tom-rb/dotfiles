@@ -6,21 +6,23 @@ Read by the setup interview while it fills in the instance. Working agents never
 
 ## Types
 
-| Type      | Role   | Prefix | Asked for by    |
-|-----------|--------|--------|-----------------|
-| `map`     | effort | `w`    | wayfinder       |
-| `task`    | task   | `t`    | wayfinder       |
-| `feature` | effort | `f`    | ways-of-working |
-| `gate`    | task   | `g`    | ways-of-working |
-| `slice`   | task   | `s`    | ways-of-working |
+| Type      | Role   | Prefix | Asked for by         |
+|-----------|--------|--------|----------------------|
+| `map`     | effort | `w`    | wayfinder            |
+| `task`    | task   | `t`    | wayfinder            |
+| `feature` | effort | `f`    | development workflow |
+| `gate`    | task   | `g`    | development workflow |
+| `slice`   | task   | `s`    | development workflow |
+
+The **development workflow** is one asker spread over several skills — `capture-intent` and the gate skills beside it. They share the three types because they are steps of one workflow, and the name is what each of them filters on.
 
 The prefix is a suggestion for the local markdown backend, which stores the type in it. The GitHub backend has no use for it.
 
 ## Labels
 
-| Label                                                                               | On               | Asked for by    |
-|-------------------------------------------------------------------------------------|------------------|-----------------|
-| `wayfinder:research`, `wayfinder:prototype`, `wayfinder:grilling`, `wayfinder:task` | a wayfinder task | wayfinder       |
-| `gate:1` … `gate:4`                                                                 | a gate           | ways-of-working |
+| Label                                                                               | On               | Asked for by         |
+|-------------------------------------------------------------------------------------|------------------|----------------------|
+| `wayfinder:research`, `wayfinder:prototype`, `wayfinder:grilling`, `wayfinder:task` | a wayfinder task | wayfinder            |
+| `gate:ux`, `gate:spec`, `gate:code-design`, `gate:slices`, `gate:diagnosis`         | a gate           | development workflow |
 
 A backend may need labels of its own, to store a field it has no native home for. Those come from the backend section of the setup skill, not from here.

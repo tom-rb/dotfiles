@@ -1,6 +1,7 @@
 ---
 title: Tracer — a typed request routes to an approved spec gate doc
-state: todo
+state: closed
+resolution: done
 ---
 
 The tracer bullet. One branch of the route, wired end to end: an intent is
@@ -44,3 +45,7 @@ Read, in this order: the gates `README.md`, `gates/spec.md`,
 `capture-intent/SKILL.md`, the `grill-spec` shim, then the two tracker tables.
 There is no automated check on any of it — `make lint` runs shellcheck over
 `*.sh` and never sees these files.
+
+## Notes
+
+- 2026-08-23 — built. `pi/skills/setup-my-skills/gates/README.md` and `gates/spec.md`, `pi/skills/capture-intent/SKILL.md`, `pi/skills/grill-spec/SKILL.md`; the label and type tables in `pi/skills/setup-my-skills/types-and-labels-registry.md` and `docs/agents/work-tracker.md` now read `development workflow` and the five word labels; `ways-of-working` is typed-only. The `Asked for by` column names the flow rather than one skill, because `capture-intent` and the gate skills share the three types — noted in both tables.
