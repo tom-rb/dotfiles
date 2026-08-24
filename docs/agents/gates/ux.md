@@ -33,7 +33,7 @@ A screen is judged by looking at it, so build it before writing about it. `/prot
 <surface a reader would reasonably expect here and will not get>
 ```
 
-**Visible states** is where the gate earns its keep. The happy screen designs itself; the empty one, the slow one, and the broken one are the three that otherwise get invented in the last slice.
+The happy screen designs itself. **Visible states** is for the other three — the empty one, the slow one, and the broken one — which otherwise get invented in the last slice.
 
 **Interactions** covers every control the mockup shows, including the ones that do nothing yet.
 

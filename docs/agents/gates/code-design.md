@@ -35,11 +35,11 @@ A human reads these in seconds and says "right" or "wrong".>
 <numbered list of the calls most worth challenging now, while changing them is free>
 ```
 
-**Types & signatures** is where the gate earns its keep: it is the interface, and the interface is what a reader can judge before the implementation exists. Keep it small enough to be read at a glance — where it sprawls, the module underneath is the wrong shape.
+**Types & signatures** carries the whole interface, so keep it small enough to be read at a glance — where it sprawls, the module underneath is the wrong shape.
 
 **Test plan** names the tests at the seams, not the internals. `/tdd` holds what a good test is and how a seam is agreed; cite the spec rule each test covers, by number, so a reviewer can walk the spec and find the holes.
 
-**Least confident decisions** is not a disclaimer. Each line is an invitation for the user to overrule a call, and it is the cheapest such invitation the feature will ever get.
+**Least confident decisions** is not a disclaimer. Each line names a call the user is being asked to confirm or overrule, so write it as the choice that was made and the alternative it beat.
 
 ## Done
 

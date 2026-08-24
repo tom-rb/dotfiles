@@ -24,7 +24,7 @@ How this project's tracker names those types, what its states are, how to claim 
 
 Before touching anything, find out whether a feature already exists for what is being discussed. `list` the unresolved features and read their titles — the tracker has no text search, so this is a read and a judgement, not a query. If one matches, confirm with the user that it is the same feature before touching it. Then `get` it, `list` its tasks, `get` every resolved gate doc, and continue from the first unresolved gate or the first unresolved slice. An approved gate is redone only when the user asks for it or a later gate invalidates it.
 
-Where none matches, `create` the feature, titled with the feature's name. Its body is two or three sentences: what is being built and for whom. That is all — the gates hold the thinking, and the feature is what they hang off. Confirm the work is on a feature branch, or ask the user whether the trunk is fine.
+Where none matches, `create` the feature, titled with the feature's name. Its body is two or three sentences: what is being built and for whom. That is all — the gates hold the thinking. Confirm the work is on a feature branch, or ask the user whether the trunk is fine.
 
 Anything decided in chat that a fresh session must know, and that is not in code, in its comments, or in a gate doc, goes on the feature with `add_note`.
 

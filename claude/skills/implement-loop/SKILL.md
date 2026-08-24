@@ -10,7 +10,7 @@ You are acting as an orchestrator.
 
 Before the first task, collect what the work was planned against and keep the refs beside you. Where the tasks are slices of a feature, that is its approved spec gate doc and its approved code design gate doc — `list` the feature's tasks and `get` both. Where it is a single fix, it is the diagnosis the user approved in the chat.
 
-Every implementer and every reviewer you spawn is given those refs, and that is the leverage the whole flow buys: "does this slice match its spec" becomes a question with an answer, checked against numbered rules and agreed signatures instead of a vibe.
+Every implementer and every reviewer you spawn is given those refs, so "does this slice match its spec" is checked against numbered rules and agreed signatures instead of a vibe.
 
 ## How many tasks one implementer takes
 

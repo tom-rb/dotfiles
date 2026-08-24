@@ -25,7 +25,7 @@ The codebase is out of frame. A finding that names a file, a schema, or a call o
 
 ## Report
 
-A numbered list, most severe first. Each finding: its severity, the section and rule number it lands on, and one paragraph giving the concrete scenario the doc cannot answer. A scenario beats a general concern every time. What you checked and found sound goes in a separate list at the end, one line each.
+A numbered list, most severe first. Each finding: its severity, the section and rule number it lands on, and one paragraph giving the concrete scenario the doc cannot answer. What you checked and found sound goes in a separate list at the end, one line each.
 
 ## After the report
 

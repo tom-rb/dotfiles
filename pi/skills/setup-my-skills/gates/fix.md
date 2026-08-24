@@ -12,7 +12,7 @@ It escalates when the repair turns out to be a feature: the root cause is behavi
 
 ## Reproduce, then explain
 
-A symptom you can make appear and disappear on demand is a root cause found. A symptom you reasoned your way to is a hypothesis. Get the reproduction down to something short and repeatable first, and let it stay the thing that judges the fix.
+Until you can make the symptom appear and disappear on demand, what you have is a hypothesis. Get the reproduction down to something short and repeatable first, and let it stay the thing that judges the fix.
 
 Then explain the whole symptom, not the part that is easy to explain. Where the explanation covers four of the five things the user reported, the cause is still upstream of what you found.
 

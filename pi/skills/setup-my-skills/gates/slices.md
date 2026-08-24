@@ -18,7 +18,7 @@ Build in this shape and every wrong assumption surfaces right when it is made. B
 
 ## Keep diffs reviewable
 
-Size each slice by what a human will actually sit down and read. Where a slice is growing past that, cut it in two — this gate is the last moment that cut is free.
+Size each slice by what a human will actually sit down and read. Where a slice is growing past that, cut it in two.
 
 ## The document
 

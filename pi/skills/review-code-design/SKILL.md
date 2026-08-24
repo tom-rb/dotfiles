@@ -12,7 +12,7 @@ Count the coverage between the two approved docs while the design is still prose
 
 ## Hunt for
 
-Walk the spec's numbered rules in order and find each one's test in the test plan. A rule with nowhere to land is the finding this review exists for.
+Walk the spec's numbered rules in order and find each one's test in the test plan.
 
  - **UNCOVERED** — a numbered spec rule no test in the test plan cites; an entity in the operational model with no type to live in.
  - **MISFIT** — the design contradicts the code that is there: a function called with a shape it does not have, a module assumed deeper than it is, a file placed where this codebase puts something else.
