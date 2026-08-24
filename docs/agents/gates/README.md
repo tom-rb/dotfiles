@@ -2,7 +2,7 @@
 
 A **gate** is a decision made before implementation code exists, where changing it costs a sentence instead of a rewrite. Each gate produces one document and stops for the user's approval. Every gate closes before the next opens, and implementation code starts after the last one.
 
-The files beside this one are the gates. Read this file first, then the one you are running.
+The gates are the files listed below. Read this file first, then the one you are running.
 
 | File             | Gate                            | Label              |
 |------------------|---------------------------------|--------------------|

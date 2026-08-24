@@ -42,4 +42,4 @@ A **scenario** — this input, that outcome — is downstream of the model and b
 
 The gate is done when every state in the operational model has every arriving event accounted for, every rule is numbered and testable, and the user has approved the doc through the protocol in `README.md`.
 
-Then hand off: `/review-specs` for a fresh-context read of the doc, fix what it finds, and `/design-code` for the next gate.
+Then read `spec-review.md` beside this file and follow it: the doc gets a fresh-context read, and what it finds is fixed before the next gate opens.

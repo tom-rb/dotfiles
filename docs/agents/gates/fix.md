@@ -8,7 +8,7 @@ Read `README.md` beside this file first: it holds the approval protocol this bra
 
 A defect is not a feature. Most fixes are a diagnosis, a change, and a test, and none of that is worth a work item — so this branch creates nothing on the tracker. The diagnosis is written into the chat, and the user approves it there.
 
-It escalates when the repair turns out to be a feature: the root cause is behaviour nobody ever specified, or the fix changes what the system does rather than restoring what it was meant to do. Then, and only then, `create` the feature per `README.md`, `create` the diagnosis as a task under it carrying `gate:diagnosis` with the body already written, resolve it as approved, and hand off to `/grill-spec`.
+It escalates when the repair turns out to be a feature: the root cause is behaviour nobody ever specified, or the fix changes what the system does rather than restoring what it was meant to do. Then, and only then, `create` the feature per `README.md`, `create` the diagnosis as a task under it carrying `gate:diagnosis` with the body already written, resolve it as approved, and ask the user to run `/grill-spec`.
 
 ## Reproduce, then explain
 
@@ -43,4 +43,4 @@ Then explain the whole symptom, not the part that is easy to explain. Where the 
 
 The branch is done when the reproduction is a sequence someone else can run, the root cause accounts for every part of the symptom, the blast radius has been searched, and the user has approved the diagnosis through the protocol in `README.md`.
 
-Then hand off: `/implement-loop` builds the fix, starting from the failing test.
+Then ask the user to invoke `/implement-loop`, which builds the fix starting from the failing test.

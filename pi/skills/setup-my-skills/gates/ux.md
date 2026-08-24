@@ -43,5 +43,5 @@ The gate is done when every screen has a mockup the user has said yes to, every 
 
 Then hand off, by what sits behind the surface:
 
- - The mockups need the system to do something it cannot do yet → `/grill-spec`, and the spec gate runs next.
- - The mockups rearrange behaviour the system already has → `/design-code`. The spec gate has nothing to add, so skip it.
+ - The mockups need the system to do something it cannot do yet → the spec gate runs next: ask the user to run `/grill-spec`.
+ - The mockups rearrange behaviour the system already has → ask the user to run `/design-code`. The spec gate has nothing to add, so skip it.

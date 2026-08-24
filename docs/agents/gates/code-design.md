@@ -45,4 +45,4 @@ A human reads these in seconds and says "right" or "wrong".>
 
 The gate is done when every rule in the approved spec is covered by a test in the plan, every file in the Files list appears in the call stack or the test plan, and the user has approved the doc through the protocol in `README.md`.
 
-Then hand off: `/review-code-design` for a fresh-context read of the doc, fix what it finds, and `/plan-slices` for the next gate.
+Then read `code-design-review.md` beside this file and follow it: the doc gets a fresh-context read, and what it finds is fixed before the next gate opens.
