@@ -1,6 +1,7 @@
 ---
 title: Ways-of-working redesign — one flow, one skill per step
-state: todo
+state: closed
+resolution: done
 ---
 
 Replace the `ways-of-working` monolith with a routed flow of single-purpose skills: an intent router, three entry branches, four gate docs, two fresh-context reviewers, and an implement loop. This item is the high-level design only — the skill prose is not written yet.
@@ -106,3 +107,8 @@ Every rule lives where it bites, once.
   - The five `gate:*` label rows all land in `s001`, in both the registry and this repo's rendered `docs/agents/work-tracker.md`.
   - `s002` (main line) before `s003` (UX and fix branches), because both of `s003`'s branches converge into `s002`'s gates.
   - Proof of a slice is the user's read, listed file by file at the end of each slice. Nothing here is reachable by `make lint`, which is shellcheck over `*.sh`.
+- 2026-08-24 — shipped. All four slices closed. The flow is `capture-intent`
+  routing into `docs/agents/gates/`, five gate files, three gate skills plus the
+  fix branch, two fresh-context reviewers, and `implement-loop` driving the
+  slices against the approved docs. `setup-my-skills` installs it into a
+  project. `ways-of-working` is gone.

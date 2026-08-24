@@ -82,4 +82,20 @@ Rewrite an existing tracker section in place. Show the user the line, and write 
 
 ---
 
-Tell the user setup is done, and name the skills the tracker now serves — the rows of the type table say which.
+## Step 2 — Install the gates
+
+The development workflow is a set of skills the user types, and a typed-only skill cannot be reached by another skill. So the text each step actually follows lives in plain files that any agent reads by path, and this step puts them in the project. It ends when `docs/agents/gates/` holds a copy of every file in `gates/`, next to this one.
+
+### Read what is already there
+
+Where `docs/agents/gates/` exists, the project already runs the flow and may have edited it. Compare it against `gates/` file by file, show the user what differs, and let them choose per file. Nothing is overwritten silently.
+
+### Copy
+
+Copy every file from `gates/` into `docs/agents/gates/`, unchanged. There is nothing to render: the one project-specific path they name is `docs/agents/work-tracker.md`, which step 1 wrote.
+
+The exception is the labels. Each gate file names its own `gate:*` label, so where step 1 renamed one, carry that rename into the copy.
+
+---
+
+Tell the user setup is done, and name what was installed.
