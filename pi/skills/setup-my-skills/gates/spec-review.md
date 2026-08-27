@@ -25,6 +25,8 @@ A numbered list, most severe first. Each finding: its severity, the section and 
 
 ## After the report
 
-Findings belong in the doc, not in the chat. Walk them with the user: `update` the body for each one they accept. The doc was approved, so once the body changes, re-run the approval ask from `README.md` beside this file before moving on.
+Findings belong in the doc, not in the chat. Walk them with the user: `update` the body for each one they accept, and say plainly why the rest stand.
+
+The doc is still open, so the walk hands back to the protocol in `README.md` beside this file, which carries the gate from here to resolved.
 
 Then the next gate is the user's to open: ask them to run `/design-code`.

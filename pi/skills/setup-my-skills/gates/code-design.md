@@ -43,6 +43,6 @@ A human reads these in seconds and says "right" or "wrong".>
 
 ## Done
 
-The gate is done when every rule in the approved spec is covered by a test in the plan, every file in the Files list appears in the call stack or the test plan, and the user has approved the doc through the protocol in `README.md`.
+The gate is agreed when every rule in the approved spec is covered by a test in the plan, every file in the Files list appears in the call stack or the test plan, and the user has said yes through the protocol in `README.md`.
 
-Then read `code-design-review.md` beside this file and follow it: the doc gets a fresh-context read, and what it finds is fixed before the next gate opens.
+That yes authorizes the review, not the resolution. Read `code-design-review.md` beside this file and follow it: the doc gets a fresh-context read while it is still open, what it finds is fixed in place, and the review file ends by resolving the gate.

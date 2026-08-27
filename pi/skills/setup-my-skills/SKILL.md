@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Set up my skills
 
-Prepare one repository for this skill collection. The user runs this once. Afterwards no agent reads this skill again — it leaves behind the files that working agents read instead.
+Prepare one repository for this skill collection. The user runs this once. Afterwards no agent reads this skill again — it install the files that working agents read instead.
 
 Work through the steps below in order, with the user present.
 
@@ -82,9 +82,9 @@ Rewrite an existing tracker section in place. Show the user the line, and write 
 
 ---
 
-## Step 2 — Install the gates
+## Step 2 — Install the development workflow skills
 
-The development workflow is a set of skills the user types, and a typed-only skill cannot be reached by another skill. So the text each step actually follows lives in plain files that any agent reads by path, and this step puts them in the project. It ends when `docs/agents/gates/` holds a copy of every file in `gates/`, next to this one.
+The development workflow is a set of skills. Some of the skills are only revealed to the model by previously invoked skills, this is the principle of progressive disclosure. To implement this, the text each step in the workflow actually follows lives in plain files that any agent reads by path, and this installation step puts them in the project. It ends when `docs/agents/gates/` holds a copy of every file in `gates/`, next to this one.
 
 ### Read what is already there
 

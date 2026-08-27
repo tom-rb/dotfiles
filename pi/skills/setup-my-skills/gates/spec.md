@@ -40,6 +40,6 @@ A **scenario** — this input, that outcome — is downstream of the model and b
 
 ## Done
 
-The gate is done when every state in the operational model has every arriving event accounted for, every rule is numbered and testable, and the user has approved the doc through the protocol in `README.md`.
+The gate is agreed when every state in the operational model has every arriving event accounted for, every rule is numbered and testable, and the user has said yes through the protocol in `README.md`.
 
-Then read `spec-review.md` beside this file and follow it: the doc gets a fresh-context read, and what it finds is fixed before the next gate opens.
+That yes authorizes the review, not the resolution. Read `spec-review.md` beside this file and follow it: the doc gets a fresh-context read while it is still open, what it finds is fixed in place, and the review file ends by resolving the gate.

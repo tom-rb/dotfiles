@@ -23,6 +23,8 @@ A numbered list, most severe first. Each finding: its severity, the section and 
 
 ## After the report
 
-Findings belong in the doc, not in the chat. Walk them with the user: `update` the body for each one they accept, and say plainly why the rest stand. Where a finding lands on the spec instead of the design, that gate reopens — the backtracking rule in `README.md` beside this file says how. The design doc was approved, so once its body changes, re-run the approval ask there before moving on.
+Findings belong in the doc, not in the chat. Walk them with the user: `update` the body for each one they accept, and say plainly why the rest stand. Where a finding lands on the spec instead of the design, that gate reopens — the backtracking rule in `README.md` beside this file says how.
+
+The design doc is still open, so the walk hands back to the protocol in `README.md`, which carries the gate from here to resolved.
 
 Then the next gate is the user's to open: ask them to run `/plan-slices`.
